@@ -14,6 +14,7 @@ public class InputExample {
         String stringaInserita = input.nextLine();
 
         System.out.println(stringaInserita);
+        
     }
 }
 
